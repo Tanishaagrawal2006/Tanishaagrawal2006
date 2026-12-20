@@ -5,7 +5,7 @@
 <br/>
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com/?font=Inter&weight=600&size=22&duration=3000&pause=900&color=D946EF&center=true&vCenter=true&width=700&lines=Data+Analyst+%26+Scientist;AI+%26+Data+Intelligence+Intern+%40+Graphura+India;PR+Lead+%40+HackData+%26+Surge;Google+Developer+Groups+-+EM+Lead" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com/?font=Inter&weight=600&size=22&duration=3000&pause=900&color=D946EF&center=true&vCenter=true&width=750&lines=Data+Analyst+%26+Scientist;B.Tech+CSE+%40+Shiv+Nadar+Institution+of+Eminence;Ex+Data+%26+AI+Intelligence+Intern+%40+Graphura+India;Time-Series+Forecasting+%7C+NLP+%7C+Search+Algorithms" alt="Typing SVG" />
 </a>
 
 <br/><br/>
@@ -23,7 +23,7 @@
 
 I am Tanisha, a Computer Science Engineering student with a focus on Data Analysis, Machine Learning, and Applied AI.
 
-I work across the data lifecycle, from preprocessing and feature engineering to building and evaluating classification models, and I enjoy translating that work into practical, end-to-end applications. My recent projects span fraud detection, natural language processing, and sentiment analysis, and I have led cross-functional teams in both technical and organizational settings.
+I work across the data lifecycle, from preprocessing and feature engineering to statistical analysis, forecasting, and building and evaluating models. My recent projects span time-series forecasting of consumer demand, heuristic search algorithms, fraud detection, and natural language processing, and I have led teams in both technical and organizational settings.
 
 Alongside my coursework and project work, I take on leadership roles in campus technical and community events, coordinating large-scale outreach and operations for hackathons and fests.
 
@@ -33,30 +33,46 @@ Alongside my coursework and project work, I take on leadership roles in campus t
 
 **Data and AI Intelligence Intern — Graphura India Pvt. Ltd.** &nbsp;·&nbsp; `05/2026 – 07/2026`
 
-Collaborated within a five-member team to develop AI and data-driven solutions for real-world problems, contributing to the design, implementation, testing, and deployment of Machine Learning, NLP, and rule-based systems. Led the Data Science and AI Department, coordinating forty members across eight project teams.
+Built AI and data-driven applications using machine learning, NLP, and rule-based approaches, covering data preprocessing, feature engineering, model development, and evaluation. Worked on end-to-end application development including backend integration, database management, testing, and deployment. Led the Data Science and AI department, coordinating forty members across eight project teams, monitoring progress, evaluating project ideas, and facilitating technical collaboration.
 
 **Admissions On-Campus Job — Shiv Nadar Institution of Eminence** &nbsp;·&nbsp; `01/2025 – 03/2025`
 
-Maintained and updated confidential administrative databases with high accuracy, acted as a liaison between students, parents, and staff, and strengthened documentation and data management workflows.
+Maintained and updated confidential student databases in Google Sheets with high accuracy, consistency, and reliability, and acted as a liaison between students, parents, and administrative staff, resolving queries and coordinating information across stakeholders.
 
 ---
 
 ## Projects
 
+**From Gen Z Interests to Market Trends: Predicting Emerging Consumer Demand**
+`Python` · `Pandas` · `Statistical Analysis` · `Statsmodels` · `Time-Series Forecasting` &nbsp;·&nbsp; `09/2026 – 12/2026`
+
+Analysed Google Trends, stock market, and retail sales data to investigate how online consumer interest relates to emerging market demand across four consumer sectors. Applied stationarity tests, Granger causality, time-series decomposition, and forecasting models to evaluate the predictive value of search trends.
+
+[View on GitHub](https://github.com/Tanishaagrawal2006?tab=repositories) <!-- TODO: replace with the exact repo link -->
+
+**Scrabble AI: Comparing Four Search Techniques**
+`Python` · `AI` · `Search Algorithms` · `Heuristic Optimization` &nbsp;·&nbsp; `10/2026 – 12/2026`
+
+Developed a two-player Scrabble game with an AI agent that uses heuristic-based move evaluation to optimize strategic decision-making. Implemented and compared Hill Climbing, Tabu Search, Simulated Annealing, and Genetic Algorithms through controlled experiments against a greedy baseline.
+
+[View on GitHub](https://github.com/Tanishaagrawal2006?tab=repositories) <!-- TODO: replace with the exact repo link -->
+
 **Job Scam Detection — Career Building Platform**
 `Python` · `Machine Learning` · `NLP` · `Supabase` · `Render` &nbsp;·&nbsp; `06/2026`
 
-A web application that analyzes job posting URLs and predicts whether an opportunity is genuine or potentially fraudulent, using a hybrid framework that combines Machine Learning, NLP, and rule-based analysis. Includes career-development modules for profile creation, skill assessment, HR review requests, and progress tracking. Built collaboratively with a five-member team covering data extraction, system architecture, feature engineering, and model validation.
+A web application that analyzes job posting URLs and predicts whether an opportunity is genuine or potentially fraudulent, using a hybrid framework that combines Machine Learning, NLP, and rule-based analysis. Includes career-development modules for profile creation, skill assessment, HR review requests, and progress tracking. Backed by Supabase and deployed on Render, built collaboratively with a five-member team.
+
+[View on GitHub](https://github.com/Tanishaagrawal2006?tab=repositories) <!-- TODO: replace with the exact repo link -->
 
 **Gen Review AI — Restaurant Review Management**
 `Python` · `NLP` · `Machine Learning` &nbsp;·&nbsp; `06/2026 – 07/2026`
 
-A QR-based customer feedback system that collects restaurant experiences and generates personalized review suggestions using sentiment analysis and text processing. Integrates Google Maps redirection through restaurant-specific Map IDs so customers can post reviews directly, streamlining the feedback-to-review workflow end to end.
+A QR-based customer feedback system that collects restaurant experiences and generates personalized review suggestions using sentiment analysis and text processing. Integrates Google Maps redirection through restaurant-specific Map IDs so customers can post reviews directly.
 
 **Intern Resume Readiness Scorer**
 `Python` · `Machine Learning` · `Data Analysis` &nbsp;·&nbsp; `05/2026`
 
-A portfolio evaluation system that assesses internship readiness based on skills, projects, certifications, experience, and profile completeness. Combines Machine Learning predictions with keyword-based scoring to identify skill gaps and generate personalized improvement recommendations.
+An AI-based evaluation tool that assesses internship and resume readiness based on skills, projects, certifications, experience, and profile completeness. Combines Machine Learning predictions with keyword-based scoring to identify skill gaps and generate personalized improvement recommendations.
 
 ---
 
@@ -69,19 +85,24 @@ A portfolio evaluation system that assesses internship readiness based on skills
 ![Python](https://img.shields.io/badge/Python-1a1030?style=for-the-badge&logo=python&logoColor=C77DFF)
 ![C](https://img.shields.io/badge/C-1a1030?style=for-the-badge&logo=c&logoColor=C77DFF)
 ![SQL](https://img.shields.io/badge/SQL-1a1030?style=for-the-badge&logo=postgresql&logoColor=C77DFF)
-![MySQL](https://img.shields.io/badge/MySQL-1a1030?style=for-the-badge&logo=mysql&logoColor=C77DFF)
-![HTML](https://img.shields.io/badge/HTML-1a1030?style=for-the-badge&logo=html5&logoColor=C77DFF)
 
-**Data and AI**
+**Data Analysis and Visualization**
 
 ![Pandas](https://img.shields.io/badge/Pandas-241046?style=for-the-badge&logo=pandas&logoColor=D946EF)
 ![NumPy](https://img.shields.io/badge/NumPy-241046?style=for-the-badge&logo=numpy&logoColor=D946EF)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-241046?style=for-the-badge&logo=scikitlearn&logoColor=D946EF)
-![Machine Learning](https://img.shields.io/badge/Machine_Learning-241046?style=for-the-badge&logoColor=D946EF)
-![NLP](https://img.shields.io/badge/NLP-241046?style=for-the-badge&logoColor=D946EF)
-![Feature Engineering](https://img.shields.io/badge/Feature_Engineering-241046?style=for-the-badge&logoColor=D946EF)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-241046?style=for-the-badge&logo=matplotlib&logoColor=D946EF)
+![Statsmodels](https://img.shields.io/badge/%F0%9F%93%8A_Statsmodels-241046?style=for-the-badge&logoColor=D946EF)
+![Excel](https://img.shields.io/badge/Excel-241046?style=for-the-badge&logo=microsoftexcel&logoColor=D946EF)
 
-**Cloud and Tools**
+**Machine Learning**
+
+![scikit-learn](https://img.shields.io/badge/scikit--learn-241046?style=for-the-badge&logo=scikitlearn&logoColor=D946EF)
+![NLP](https://img.shields.io/badge/%F0%9F%92%AC_NLP-241046?style=for-the-badge&logoColor=D946EF)
+![Time-Series Forecasting](https://img.shields.io/badge/%F0%9F%93%88_Time--Series_Forecasting-241046?style=for-the-badge&logoColor=D946EF)
+![Feature Engineering](https://img.shields.io/badge/%E2%9A%99%EF%B8%8F_Feature_Engineering-241046?style=for-the-badge&logoColor=D946EF)
+![Model Evaluation](https://img.shields.io/badge/%F0%9F%8E%AF_Model_Evaluation-241046?style=for-the-badge&logoColor=D946EF)
+
+**Tools and Platforms**
 
 ![AWS](https://img.shields.io/badge/AWS-2d0a3d?style=for-the-badge&logo=amazonaws&logoColor=F472B6)
 ![Linux](https://img.shields.io/badge/Linux-2d0a3d?style=for-the-badge&logo=linux&logoColor=F472B6)
@@ -89,7 +110,6 @@ A portfolio evaluation system that assesses internship readiness based on skills
 ![GitHub](https://img.shields.io/badge/GitHub-2d0a3d?style=for-the-badge&logo=github&logoColor=F472B6)
 ![Supabase](https://img.shields.io/badge/Supabase-2d0a3d?style=for-the-badge&logo=supabase&logoColor=F472B6)
 ![Render](https://img.shields.io/badge/Render-2d0a3d?style=for-the-badge&logo=render&logoColor=F472B6)
-![Excel](https://img.shields.io/badge/Excel-2d0a3d?style=for-the-badge&logo=microsoftexcel&logoColor=F472B6)
 
 </div>
 
@@ -119,6 +139,9 @@ Shiv Nadar Institution of Eminence &nbsp;·&nbsp; `08/2024 – Present` &nbsp;·
 **Senior Secondary Education**
 Sant Gyaneshwar Model School, Delhi &nbsp;·&nbsp; `2022 – 2024` &nbsp;·&nbsp; 87%
 
+**Secondary Education**
+Delhi Public School, Gurugram &nbsp;·&nbsp; `2020 – 2022` &nbsp;·&nbsp; 92%
+
 ---
 
 ## GitHub Analytics
@@ -139,9 +162,6 @@ Sant Gyaneshwar Model School, Delhi &nbsp;·&nbsp; `2022 – 2024` &nbsp;·&nbsp
   />
 </p>
 
-<br/><br/>
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Tanishaagrawal2006&hide_border=true&bg_color=0f0c29&color=C77DFF&line=D946EF&point=F472B6&area=true&area_color=7c3aed&title_color=D946EF" alt="Activity Graph" />
 
 </div>
 
